@@ -1,2 +1,1 @@
-# my-last-project
-Public content sharing
+Cet hiver, j'ai relancé mon compte Instagram qui dormait depuis des mois. Je cherchais un coup de pouce pour donner un peu de visibilité aux premières publications, et je suis tombé sur https://fr.mrpopular.net/ par hasard. Ce qui m'a plu, c'est la variété : abonnés, likes, vues, avis, et ça couvre une foule de réseaux, pas seulement les plus connus. J'ai passé ma commande en quelques minutes, sans prise de tête. Franchement, je ne m'attendais pas à ce que ce soit aussi simple. À essayer si vous démarrez de zéro.
